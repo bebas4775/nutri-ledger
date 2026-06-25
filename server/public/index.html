@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Nutri Ledger Dashboard</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <aside class="sidebar">
+    <div class="brand"><span>NL</span><strong>NUTRI LEDGER</strong></div>
+    <a class="active" href="#">Dashboard</a>
+    <a href="#">Pasien</a>
+    <a href="#">Riwayat Token</a>
+    <a href="#">Peringatan</a>
+    <a href="#">Laporan</a>
+  </aside>
+
+  <main>
+    <header>
+      <div>
+        <p>Tenaga Kesehatan</p>
+        <h1>Dashboard</h1>
+      </div>
+      <button>Tambah Pasien</button>
+    </header>
+
+    <section class="metrics">
+      <article><span>Total Pasien</span><strong>128</strong></article>
+      <article><span>Terverifikasi Hari Ini</span><strong id="verified-count">95</strong></article>
+      <article><span>Peringatan</span><strong class="red">12</strong></article>
+      <article><span>Kepatuhan 7 Hari</span><strong>87%</strong></article>
+    </section>
+
+    <section class="panel">
+      <div class="panel-head">
+        <h2>Pasien Terbaru</h2>
+        <span id="sync-status">Menunggu scan dari aplikasi</span>
+      </div>
+      <table>
+        <thead>
+          <tr>
+            <th>Nama Pasien</th>
+            <th>Usia Kehamilan</th>
+            <th>Status Hari Ini</th>
+            <th>Terakhir Scan</th>
+          </tr>
+        </thead>
+        <tbody id="patient-body"></tbody>
+      </table>
+    </section>
+  </main>
+
+  <aside class="detail" id="detail">
+    <button class="close" id="close-detail">×</button>
+    <h2>Detail Token</h2>
+    <div class="grid">
+      <span>Pasien</span><strong id="detail-patient">Siti A.</strong>
+      <span>Usia Kehamilan</span><strong id="detail-age">24 minggu</strong>
+      <span>Waktu Verifikasi</span><strong id="detail-time">Menunggu scan</strong>
+      <span>Token ID</span><strong id="detail-token">-</strong>
+    </div>
+    <h3>Nutrisi yang Terverifikasi</h3>
+    <div class="list" id="detail-nutrients"></div>
+    <h3>Perangkat</h3>
+    <div class="grid">
+      <span>Patch ID</span><strong id="detail-patch">PCH-7F3A11</strong>
+      <span>Status Patch</span><strong class="green">Aktif</strong>
+    </div>
+  </aside>
+
+  <script src="dashboard.js"></script>
+</body>
+</html>
